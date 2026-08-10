@@ -1,2 +1,10 @@
-python-telegram-bot
-requests
+telebot==4.14.0
+requests==2.31.0
+flask==3.0.0
+flask-cors==4.0.0
+pycryptodome==3.18.0
+protobuf==4.24.0
+pytz==2023.3
+aiohttp==3.9.0
+gunicorn==21.2.0
+python-dotenv==1.0.0
